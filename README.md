@@ -95,6 +95,6 @@ Open in browser:
 
 🙌 Author
 
-TEJESHWAR M
+Ayesha Tarannum D
 CSE Student
 GitHub: https://github.com/YOUR-USERNAME
